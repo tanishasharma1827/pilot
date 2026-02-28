@@ -6,38 +6,34 @@ It predicts trip costs using ML regression, optimizes multi-stop routes using th
 
 ---
 
-## 🚀 Features
+##  Features
 
-### 💰 1. ML-Based Cost Prediction
+### 1. ML-Based Cost Prediction
 - XGBoost regression model
 - Budget feasibility scoring
 - Cost breakdown (Accommodation, Transport, Food, Activities, Misc)
 - Confidence indicator
 
-### 🗺️ 2. Route Optimization
+### 2. Route Optimization
 - Travelling Salesman Problem (TSP)
 - 2-opt optimization improvement
 - Haversine distance calculation
 - Estimated travel time between stops
 - Optimized stop order visualization
 
-### 💎 3. Hidden Gem Discovery
+### 3. Hidden Gem Discovery
 - Curated off-beat destination recommendations
 - Rating-based suggestions
 - Localized exploration support
 
-### 📋 4. AI-Generated Itinerary
+### 4. AI-Generated Itinerary
 - Dynamic day-wise travel plan
 - Morning / Afternoon / Evening structured schedule
 - Budget-conscious recommendations
 - Travel tips & transport suggestions
 
-### 📥 5. PDF Export
-- Download complete travel plan
-- Includes cost breakdown, optimized route, gems & itinerary
-- Clean formatted document using ReportLab
 
-### 🔐 6. Authentication System
+### 5. Authentication System
 - Secure login & signup
 - Demo credentials available
 - User trip history
@@ -45,7 +41,7 @@ It predicts trip costs using ML regression, optimizes multi-stop routes using th
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 
 ### Frontend
 - Streamlit
